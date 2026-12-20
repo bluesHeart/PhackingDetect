@@ -173,4 +173,4 @@ If the anchors can’t be found, treat the item as a false positive.
 
 ## License
 
-MIT (see `LICENSE`).
+MITNC-1.0 (see `LICENSE`).
